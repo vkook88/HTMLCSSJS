@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: #0E0E11;
+    color: white;
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 60px;
+    font-size: 18px;
+}
+
+.logo{
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav a{
+    margin: 0 20px;
+    text-decoration: none;
+    color: white;
+}
+
+.phone{
+    font-weight: 600;
+}
+
+
+.main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px 60px;
+}
+
+.text-block h1{
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.text-block p{
+    margin: 20px 0;
+    font-size: 18px;
+    line-height: 1.5;
+    max-width: 380px;
+}
+
+button{
+    background: #E63936;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+
+.image-block{
+    position: relative;
+}
+
+.circle{
+    width: 420px;
+    height: 420px;
+    border: 12px solid rgba(255,255,255,0.7);
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.image-block img{
+    position: relative;
+    width: 360px;
+    z-index: 2;
+    top: 30px;
+    right: -40px;
+}
+
+
+
+
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+    background: #f5f5f5;
+}
+
+.hero-content {
+    max-width: 50%;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.hero-image {
+    width: 350px;
+    height: 350px;;
+    border-radius: 50%;
+}
+
+
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 10%;
+    background: white;
+}
+
+.stat {
+    text-align: center;
+    max-width: 200px;
+}
+
+.stat h2 {
+    font-size: 40px;
+    color: #c70000;
+    margin-bottom: 10px;
+}
+
+
+
+
+.after-course {
+    padding: 60px 10%;
+    background: #fafafa;
+}
+
+.after-course h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin-top: 0;
+    font-size: 22px;
+    color: #222;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+
